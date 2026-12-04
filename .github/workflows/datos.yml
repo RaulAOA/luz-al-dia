@@ -1,0 +1,68 @@
+name: Datos y web
+
+on:
+  schedule:
+    # 19:45 UTC = 20:45 en invierno / 21:45 en verano: REE ya ha publicado los precios de mañana
+    - cron: "45 19 * * *"
+    # Repaso de la mañana: recoge la generación consolidada y reintenta si falló la tarde anterior
+    - cron: "15 7 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar
+        run: pip install -e ".[dev]"
+
+      - name: Tests
+        run: pytest -q
+
+      - name: Descargar de REE, transformar y comprobar la calidad
+        if: github.event_name != 'push'
+        run: python -m luz actualizar
+
+      - name: Guardar los datos en el repositorio
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data
+          if git diff --cached --quiet; then
+            echo "Sin datos nuevos"
+          else
+            git commit -m "datos: actualización $(TZ=Europe/Madrid date +%F)"
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  desplegar:
+    needs: datos
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
