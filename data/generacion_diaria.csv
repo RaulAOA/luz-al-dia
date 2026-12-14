@@ -17708,9 +17708,10 @@ fecha,tecnologia,tipo,mwh
 2026-12-09,Solar térmica,renovable,5242.256
 2026-12-09,Turbina de vapor,no_renovable,6891.6
 2026-12-10,Biocombustibles,renovable,11138
+2026-12-10,Carbón,no_renovable,3408.6
 2026-12-10,Ciclo combinado,no_renovable,237095
 2026-12-10,Cogeneración,no_renovable,47321.1
-2026-12-10,Eólica,renovable,174012.2
+2026-12-10,Eólica,renovable,174014.1
 2026-12-10,Hidráulica,renovable,68802.3
 2026-12-10,Nuclear,no_renovable,145990.8
 2026-12-10,Residuos no renovables,no_renovable,3367.3
@@ -17718,14 +17719,37 @@ fecha,tecnologia,tipo,mwh
 2026-12-10,Solar fotovoltaica,renovable,144907.666
 2026-12-10,Solar térmica,renovable,6015.134
 2026-12-10,Turbina de vapor,no_renovable,6891.6
-2026-12-11,Biocombustibles,renovable,12997.4
-2026-12-11,Ciclo combinado,no_renovable,171045.8
-2026-12-11,Cogeneración,no_renovable,46594
-2026-12-11,Eólica,renovable,252572.7
-2026-12-11,Hidráulica,renovable,64089
+2026-12-11,Biocombustibles,renovable,12634.8
+2026-12-11,Carbón,no_renovable,5940.8
+2026-12-11,Ciclo combinado,no_renovable,182378.6
+2026-12-11,Cogeneración,no_renovable,46357.2
+2026-12-11,Eólica,renovable,254178.3
+2026-12-11,Hidráulica,renovable,64157.8
 2026-12-11,Nuclear,no_renovable,145974.7
-2026-12-11,Residuos no renovables,no_renovable,3444.45
-2026-12-11,Residuos renovables,renovable,2318.75
-2026-12-11,Solar fotovoltaica,renovable,129771.648
-2026-12-11,Solar térmica,renovable,4998.552
+2026-12-11,Residuos no renovables,no_renovable,3435.6
+2026-12-11,Residuos renovables,renovable,2310.4
+2026-12-11,Solar fotovoltaica,renovable,135142.16
+2026-12-11,Solar térmica,renovable,5125.74
 2026-12-11,Turbina de vapor,no_renovable,6891.6
+2026-12-12,Biocombustibles,renovable,13016.3
+2026-12-12,Ciclo combinado,no_renovable,171993
+2026-12-12,Cogeneración,no_renovable,43043.3
+2026-12-12,Eólica,renovable,180175.1
+2026-12-12,Hidráulica,renovable,56314
+2026-12-12,Nuclear,no_renovable,145982.2
+2026-12-12,Residuos no renovables,no_renovable,3461.8
+2026-12-12,Residuos renovables,renovable,2391.3
+2026-12-12,Solar fotovoltaica,renovable,138004.27
+2026-12-12,Solar térmica,renovable,5722.73
+2026-12-12,Turbina de vapor,no_renovable,5980.8
+2026-12-13,Biocombustibles,renovable,13062.5
+2026-12-13,Ciclo combinado,no_renovable,224850.1
+2026-12-13,Cogeneración,no_renovable,41778.4
+2026-12-13,Eólica,renovable,85967.2
+2026-12-13,Hidráulica,renovable,57904.2
+2026-12-13,Nuclear,no_renovable,145985.1
+2026-12-13,Residuos no renovables,no_renovable,3641.2
+2026-12-13,Residuos renovables,renovable,2399.3
+2026-12-13,Solar fotovoltaica,renovable,133279.416
+2026-12-13,Solar térmica,renovable,5015.084
+2026-12-13,Turbina de vapor,no_renovable,5910.8
