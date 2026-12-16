@@ -17754,7 +17754,7 @@ fecha,tecnologia,tipo,mwh
 2026-12-12,Solar térmica,renovable,5722.73
 2026-12-12,Turbina de vapor,no_renovable,5980.8
 2026-12-13,Biocombustibles,renovable,13062.5
-2026-12-13,Carbón,no_renovable,5940.8
+2026-12-13,Carbón,no_renovable,5967.5
 2026-12-13,Ciclo combinado,no_renovable,224850.1
 2026-12-13,Cogeneración,no_renovable,41778.4
 2026-12-13,Eólica,renovable,85968.4
@@ -17765,14 +17765,26 @@ fecha,tecnologia,tipo,mwh
 2026-12-13,Solar fotovoltaica,renovable,133279.416
 2026-12-13,Solar térmica,renovable,5015.084
 2026-12-13,Turbina de vapor,no_renovable,5910.8
-2026-12-14,Biocombustibles,renovable,13063.5
-2026-12-14,Ciclo combinado,no_renovable,276700.6
-2026-12-14,Cogeneración,no_renovable,45551.2
-2026-12-14,Eólica,renovable,94752.9
-2026-12-14,Hidráulica,renovable,75963.9
+2026-12-14,Biocombustibles,renovable,13052.5
+2026-12-14,Carbón,no_renovable,6000
+2026-12-14,Ciclo combinado,no_renovable,286133.3
+2026-12-14,Cogeneración,no_renovable,45766.8
+2026-12-14,Eólica,renovable,96097.6
+2026-12-14,Hidráulica,renovable,75829.3
 2026-12-14,Nuclear,no_renovable,146012.8
-2026-12-14,Residuos no renovables,no_renovable,3467.95
-2026-12-14,Residuos renovables,renovable,2350.15
-2026-12-14,Solar fotovoltaica,renovable,131224.107
-2026-12-14,Solar térmica,renovable,5164.593
-2026-12-14,Turbina de vapor,no_renovable,6941.6
+2026-12-14,Residuos no renovables,no_renovable,3453.15
+2026-12-14,Residuos renovables,renovable,2349.65
+2026-12-14,Solar fotovoltaica,renovable,135687.328
+2026-12-14,Solar térmica,renovable,5396.472
+2026-12-14,Turbina de vapor,no_renovable,5988.3
+2026-12-15,Biocombustibles,renovable,13410.7
+2026-12-15,Ciclo combinado,no_renovable,309195.8
+2026-12-15,Cogeneración,no_renovable,47570.1
+2026-12-15,Eólica,renovable,63460.3
+2026-12-15,Hidráulica,renovable,81191.4
+2026-12-15,Nuclear,no_renovable,145954.8
+2026-12-15,Residuos no renovables,no_renovable,3438.45
+2026-12-15,Residuos renovables,renovable,2343.35
+2026-12-15,Solar fotovoltaica,renovable,132081.007
+2026-12-15,Solar térmica,renovable,4280.493
+2026-12-15,Turbina de vapor,no_renovable,6821.6
