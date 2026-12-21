@@ -17813,14 +17813,38 @@ fecha,tecnologia,tipo,mwh
 2026-12-17,Solar fotovoltaica,renovable,69752.353
 2026-12-17,Solar térmica,renovable,1363.647
 2026-12-17,Turbina de vapor,no_renovable,6821.6
-2026-12-18,Biocombustibles,renovable,13123.4
-2026-12-18,Ciclo combinado,no_renovable,125038.6
-2026-12-18,Cogeneración,no_renovable,46626.6
-2026-12-18,Eólica,renovable,378654.2
-2026-12-18,Hidráulica,renovable,49963.3
-2026-12-18,Nuclear,no_renovable,146021.9
-2026-12-18,Residuos no renovables,no_renovable,2976.45
-2026-12-18,Residuos renovables,renovable,1725.55
-2026-12-18,Solar fotovoltaica,renovable,43497
-2026-12-18,Solar térmica,renovable,704.8
+2026-12-18,Biocombustibles,renovable,12215.2
+2026-12-18,Carbón,no_renovable,91.3
+2026-12-18,Ciclo combinado,no_renovable,148890.5
+2026-12-18,Cogeneración,no_renovable,46059.3
+2026-12-18,Eólica,renovable,367008.4
+2026-12-18,Hidráulica,renovable,65558.4
+2026-12-18,Nuclear,no_renovable,146023.1
+2026-12-18,Residuos no renovables,no_renovable,2956.4
+2026-12-18,Residuos renovables,renovable,1725.8
+2026-12-18,Solar fotovoltaica,renovable,42104.213
+2026-12-18,Solar térmica,renovable,859.187
 2026-12-18,Turbina de vapor,no_renovable,6821.6
+2026-12-19,Biocombustibles,renovable,9733.3
+2026-12-19,Carbón,no_renovable,59.7
+2026-12-19,Ciclo combinado,no_renovable,52380
+2026-12-19,Cogeneración,no_renovable,21181.9
+2026-12-19,Eólica,renovable,460183.8
+2026-12-19,Hidráulica,renovable,36812.5
+2026-12-19,Nuclear,no_renovable,146021
+2026-12-19,Residuos no renovables,no_renovable,2501
+2026-12-19,Residuos renovables,renovable,1331.8
+2026-12-19,Solar fotovoltaica,renovable,64987.781
+2026-12-19,Solar térmica,renovable,655.719
+2026-12-19,Turbina de vapor,no_renovable,5980.8
+2026-12-20,Biocombustibles,renovable,8716.8
+2026-12-20,Ciclo combinado,no_renovable,57342.8
+2026-12-20,Cogeneración,no_renovable,20658.9
+2026-12-20,Eólica,renovable,414050.4
+2026-12-20,Hidráulica,renovable,37254.9
+2026-12-20,Nuclear,no_renovable,146066.3
+2026-12-20,Residuos no renovables,no_renovable,2690.25
+2026-12-20,Residuos renovables,renovable,1509.95
+2026-12-20,Solar fotovoltaica,renovable,83704.063
+2026-12-20,Solar térmica,renovable,2717.437
+2026-12-20,Turbina de vapor,no_renovable,5910.8
