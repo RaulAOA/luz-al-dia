@@ -17839,7 +17839,7 @@ fecha,tecnologia,tipo,mwh
 2026-12-19,Turbina de vapor,no_renovable,5980.8
 2026-12-20,Biocombustibles,renovable,8716.8
 2026-12-20,Ciclo combinado,no_renovable,57342.8
-2026-12-20,Cogeneración,no_renovable,20658.9
+2026-12-20,Cogeneración,no_renovable,20664.5
 2026-12-20,Eólica,renovable,414050.4
 2026-12-20,Hidráulica,renovable,37254.9
 2026-12-20,Nuclear,no_renovable,146066.3
@@ -17848,14 +17848,14 @@ fecha,tecnologia,tipo,mwh
 2026-12-20,Solar fotovoltaica,renovable,83704.063
 2026-12-20,Solar térmica,renovable,2717.437
 2026-12-20,Turbina de vapor,no_renovable,5910.8
-2026-12-21,Biocombustibles,renovable,12943.3
-2026-12-21,Ciclo combinado,no_renovable,93770.4
-2026-12-21,Cogeneración,no_renovable,37915.5
-2026-12-21,Eólica,renovable,402742.2
-2026-12-21,Hidráulica,renovable,68139.7
-2026-12-21,Nuclear,no_renovable,146064.4
-2026-12-21,Residuos no renovables,no_renovable,2602.2
-2026-12-21,Residuos renovables,renovable,1570.7
-2026-12-21,Solar fotovoltaica,renovable,53487.766
-2026-12-21,Solar térmica,renovable,782.834
+2026-12-21,Biocombustibles,renovable,12928.9
+2026-12-21,Ciclo combinado,no_renovable,123310.3
+2026-12-21,Cogeneración,no_renovable,38329.2
+2026-12-21,Eólica,renovable,383784.4
+2026-12-21,Hidráulica,renovable,75700.6
+2026-12-21,Nuclear,no_renovable,146080
+2026-12-21,Residuos no renovables,no_renovable,2471
+2026-12-21,Residuos renovables,renovable,1569.9
+2026-12-21,Solar fotovoltaica,renovable,49503.508
+2026-12-21,Solar térmica,renovable,623.192
 2026-12-21,Turbina de vapor,no_renovable,6671.6
