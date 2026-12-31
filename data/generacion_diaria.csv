@@ -17948,3 +17948,14 @@ fecha,tecnologia,tipo,mwh
 2026-12-29,Solar fotovoltaica,renovable,129887.101
 2026-12-29,Solar térmica,renovable,4847.099
 2026-12-29,Turbina de vapor,no_renovable,7603.2
+2026-12-30,Biocombustibles,renovable,13253.7
+2026-12-30,Ciclo combinado,no_renovable,104703.7
+2026-12-30,Cogeneración,no_renovable,37403.7
+2026-12-30,Eólica,renovable,140434.2
+2026-12-30,Hidráulica,renovable,102147.1
+2026-12-30,Nuclear,no_renovable,169759.8
+2026-12-30,Residuos no renovables,no_renovable,2060.75
+2026-12-30,Residuos renovables,renovable,1196.55
+2026-12-30,Solar fotovoltaica,renovable,84054.576
+2026-12-30,Solar térmica,renovable,1112.124
+2026-12-30,Turbina de vapor,no_renovable,7603.2
